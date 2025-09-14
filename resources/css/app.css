@@ -1,0 +1,144 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Cairo', 'Tajawal', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Modern Design Enhancements */
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 5px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.metric-card {
+    background: white;
+    border-left: 4px solid #3b82f6;
+}
+
+.metric-card-green {
+    background: white;
+    border-left: 4px solid #10b981;
+}
+
+.metric-card-blue {
+    background: white;
+    border-left: 4px solid #3b82f6;
+}
+
+.metric-card-orange {
+    background: white;
+    border-left: 4px solid #f59e0b;
+}
+
+.metric-card-purple {
+    background: white;
+    border-left: 4px solid #8b5cf6;
+}
+
+.metric-card .metric-value {
+    color: #1f2937;
+    font-weight: 700;
+}
+
+.metric-card .metric-label {
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.metric-card .metric-icon {
+    color: #3b82f6;
+}
+
+.metric-card-green .metric-icon {
+    color: #10b981;
+}
+
+.metric-card-orange .metric-icon {
+    color: #f59e0b;
+}
+
+.metric-card-purple .metric-icon {
+    color: #8b5cf6;
+}
+
+/* RTL Support */
+[dir="rtl"] {
+    text-align: right;
+}
+
+[dir="rtl"] .space-x-reverse > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+}
+
+[dir="rtl"] .space-x-8 > :not([hidden]) ~ :not([hidden]) {
+    margin-right: calc(2rem * var(--tw-space-x-reverse));
+    margin-left: calc(2rem * calc(1 - var(--tw-space-x-reverse)));
+}
+
+[dir="rtl"] .ml-2 {
+    margin-right: 0.5rem;
+    margin-left: 0;
+}
+
+[dir="rtl"] .mr-2 {
+    margin-left: 0.5rem;
+    margin-right: 0;
+}
+
+[dir="rtl"] .ml-5 {
+    margin-right: 1.25rem;
+    margin-left: 0;
+}
+
+[dir="rtl"] .mr-3 {
+    margin-left: 0.75rem;
+    margin-right: 0;
+}
+
+[dir="rtl"] .ml-3 {
+    margin-right: 0.75rem;
+    margin-left: 0;
+}
+
+[dir="rtl"] .ml-4 {
+    margin-right: 1rem;
+    margin-left: 0;
+}
+
+[dir="rtl"] .mr-4 {
+    margin-left: 1rem;
+    margin-right: 0;
+}
+
+[dir="rtl"] .ml-6 {
+    margin-right: 1.5rem;
+    margin-left: 0;
+}
+
+[dir="rtl"] .mr-6 {
+    margin-left: 1.5rem;
+    margin-right: 0;
+}
+
+[dir="rtl"] .text-left {
+    text-align: right;
+}
+
+[dir="rtl"] .text-right {
+    text-align: left;
+}
+
+/* Chart containers RTL */
+[dir="rtl"] canvas {
+    direction: ltr;
+}
